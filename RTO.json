@@ -7,132 +7,102 @@
  "verified": null,
  "derived": true,
  "variant_of": null,
- "pins": [
-  {
-   "pin": "1",
-   "signal": "INPUT SIGNAL TO THE AMPLIFIER",
-   "kind": "in",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "4",
-   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "5",
-   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "13",
-   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "15",
-   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "A",
-   "signal": "INPUT SIGNAL TO THE AMPLIFIER",
-   "kind": "in",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "B",
-   "signal": "INPUT SIGNAL TO THE AMPLIFIER",
-   "kind": "in",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "D",
-   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "E",
-   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
-   "kind": "out",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "P",
-   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  },
-  {
-   "pin": "S",
-   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp",
-   "page": 1
-  }
- ],
  "straps": [],
  "power": [],
  "sources": [
   "Modules/AMPLIFIERS/M8208/MANUALS/1995 - M8208 - 8208-02-001 - COMPONENT LAYOUT.wp"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "",
+   "pin": "1",
+   "signal": "INPUT SIGNAL TO THE AMPLIFIER",
+   "kind": "in",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "4",
+   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "5",
+   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "13",
+   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "15",
+   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "A",
+   "signal": "INPUT SIGNAL TO THE AMPLIFIER",
+   "kind": "in",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "B",
+   "signal": "INPUT SIGNAL TO THE AMPLIFIER",
+   "kind": "in",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "D",
+   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "E",
+   "signal": "TWO DIRECT COUPLED ACTIVELY BALANCED OUTPUTS",
+   "kind": "out",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "P",
+   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "S",
+   "signal": "±22 VOLT DC SUPPLY VOLTAGE",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M8208.pins.json"
+ }
 }
