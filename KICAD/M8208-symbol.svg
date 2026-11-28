@@ -1,51 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1345 855" font-family="Overpass Mono, ui-monospace, monospace">
-<title>M8208: M8208 Remote Level Distribution Amplifier (Amplifiers), Ward-Beck Systems. Pinout from RTO.json.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1103 758" font-family="Overpass Mono, Consolas, ui-monospace, monospace">
+<title>M8208 Remote Level Distribution Amplifier: symbol</title>
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="215.4" y="219.8" width="914.4" height="457.2" fill="#E3EEF9" stroke="#1F5F8B" stroke-width="2.5"/>
-<line x1="164.6" y1="550.0" x2="215.4" y2="550.0" stroke="#2E6B34" stroke-width="2"/>
-<circle cx="164.6" cy="550.0" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
-<text x="223.0" y="550.0" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">INPUT-SIGNAL-TO-THE-AMPLIFIER-A</text>
-<text x="190.0" y="546.0" font-size="10" text-anchor="middle" fill="#2E6B34">1</text>
-<line x1="164.6" y1="575.4" x2="215.4" y2="575.4" stroke="#2E6B34" stroke-width="2"/>
-<circle cx="164.6" cy="575.4" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
-<text x="223.0" y="575.4" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">INPUT-SIGNAL-TO-THE-AMPLIFIER-B</text>
-<text x="190.0" y="571.4" font-size="10" text-anchor="middle" fill="#2E6B34">A</text>
-<line x1="164.6" y1="600.8" x2="215.4" y2="600.8" stroke="#2E6B34" stroke-width="2"/>
-<circle cx="164.6" cy="600.8" r="3" fill="#fff" stroke="#2E6B34" stroke-width="1.5"/>
-<text x="223.0" y="600.8" font-size="12.7" dominant-baseline="middle" text-anchor="start" fill="#1f1e1c">INPUT-SIGNAL-TO-THE-AMPLIFIER-C</text>
-<text x="190.0" y="596.8" font-size="10" text-anchor="middle" fill="#2E6B34">B</text>
-<line x1="1180.6" y1="550.0" x2="1129.8" y2="550.0" stroke="#1F5F8B" stroke-width="2"/>
-<circle cx="1180.6" cy="550.0" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
-<text x="1122.2" y="550.0" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-A</text>
-<text x="1155.2" y="546.0" font-size="10" text-anchor="middle" fill="#1F5F8B">4</text>
-<line x1="1180.6" y1="575.4" x2="1129.8" y2="575.4" stroke="#1F5F8B" stroke-width="2"/>
-<circle cx="1180.6" cy="575.4" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
-<text x="1122.2" y="575.4" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-B</text>
-<text x="1155.2" y="571.4" font-size="10" text-anchor="middle" fill="#1F5F8B">5</text>
-<line x1="1180.6" y1="600.8" x2="1129.8" y2="600.8" stroke="#1F5F8B" stroke-width="2"/>
-<circle cx="1180.6" cy="600.8" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
-<text x="1122.2" y="600.8" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-C</text>
-<text x="1155.2" y="596.8" font-size="10" text-anchor="middle" fill="#1F5F8B">D</text>
-<line x1="1180.6" y1="626.2" x2="1129.8" y2="626.2" stroke="#1F5F8B" stroke-width="2"/>
-<circle cx="1180.6" cy="626.2" r="3" fill="#fff" stroke="#1F5F8B" stroke-width="1.5"/>
-<text x="1122.2" y="626.2" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-D</text>
-<text x="1155.2" y="622.2" font-size="10" text-anchor="middle" fill="#1F5F8B">E</text>
-<line x1="621.8" y1="169.0" x2="621.8" y2="219.8" stroke="#A52A22" stroke-width="2"/>
-<circle cx="621.8" cy="169.0" r="3" fill="#fff" stroke="#A52A22" stroke-width="1.5"/>
-<text x="621.8" y="227.4" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c" transform="rotate(-90 621.8 227.4)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
-<text x="617.8" y="194.4" font-size="10" text-anchor="middle" fill="#A52A22" transform="rotate(-90 617.8 194.4)">13</text>
-<line x1="672.6" y1="169.0" x2="672.6" y2="219.8" stroke="#A52A22" stroke-width="2"/>
-<circle cx="672.6" cy="169.0" r="3" fill="#fff" stroke="#A52A22" stroke-width="1.5"/>
-<text x="672.6" y="227.4" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c" transform="rotate(-90 672.6 227.4)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
-<text x="668.6" y="194.4" font-size="10" text-anchor="middle" fill="#A52A22" transform="rotate(-90 668.6 194.4)">15</text>
-<line x1="672.6" y1="169.0" x2="672.6" y2="219.8" stroke="#A52A22" stroke-width="2"/>
-<circle cx="672.6" cy="169.0" r="3" fill="#fff" stroke="#A52A22" stroke-width="1.5"/>
-<text x="672.6" y="227.4" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c" transform="rotate(-90 672.6 227.4)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
-<text x="668.6" y="194.4" font-size="10" text-anchor="middle" fill="#A52A22" transform="rotate(-90 668.6 194.4)">P</text>
-<line x1="723.4" y1="169.0" x2="723.4" y2="219.8" stroke="#A52A22" stroke-width="2"/>
-<circle cx="723.4" cy="169.0" r="3" fill="#fff" stroke="#A52A22" stroke-width="1.5"/>
-<text x="723.4" y="227.4" font-size="12.7" dominant-baseline="middle" text-anchor="end" fill="#1f1e1c" transform="rotate(-90 723.4 227.4)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
-<text x="719.4" y="194.4" font-size="10" text-anchor="middle" fill="#A52A22" transform="rotate(-90 719.4 194.4)">S</text>
-<text x="672.6" y="101.6" font-size="14" font-weight="700" text-anchor="middle" fill="#1F5F8B">M8208</text>
-<text x="672.6" y="753.2" font-size="11" text-anchor="middle" fill="#6d6a63">Amplifiers · RTO-144 · Ward-Beck Systems</text>
+<rect x="94.3" y="174.4" width="914.4" height="457.2" fill="#E3EEF9" stroke="#1F5F8B" stroke-width="3.00"/>
+<line x1="43.5" y1="504.7" x2="94.3" y2="504.7" stroke="#2E6B34" stroke-width="2.50"/>
+<circle cx="43.5" cy="504.7" r="3.5" fill="#ffffff" stroke="#2E6B34" stroke-width="1.50"/>
+<text x="101.9" y="504.7" font-size="17.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">INPUT-SIGNAL-TO-THE-AMPLIFIER-A</text>
+<text x="68.9" y="495.6" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#2E6B34">1</text>
+<line x1="43.5" y1="530.0" x2="94.3" y2="530.0" stroke="#2E6B34" stroke-width="2.50"/>
+<circle cx="43.5" cy="530.0" r="3.5" fill="#ffffff" stroke="#2E6B34" stroke-width="1.50"/>
+<text x="101.9" y="530.0" font-size="17.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">INPUT-SIGNAL-TO-THE-AMPLIFIER-B</text>
+<text x="68.9" y="521.0" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#2E6B34">A</text>
+<line x1="43.5" y1="555.5" x2="94.3" y2="555.5" stroke="#2E6B34" stroke-width="2.50"/>
+<circle cx="43.5" cy="555.5" r="3.5" fill="#ffffff" stroke="#2E6B34" stroke-width="1.50"/>
+<text x="101.9" y="555.5" font-size="17.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">INPUT-SIGNAL-TO-THE-AMPLIFIER-C</text>
+<text x="68.9" y="546.4" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#2E6B34">B</text>
+<line x1="1059.5" y1="504.7" x2="1008.7" y2="504.7" stroke="#1F5F8B" stroke-width="2.50"/>
+<circle cx="1059.5" cy="504.7" r="3.5" fill="#ffffff" stroke="#1F5F8B" stroke-width="1.50"/>
+<text x="1001.1" y="504.7" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-A</text>
+<text x="1034.1" y="495.6" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#1F5F8B">4</text>
+<line x1="1059.5" y1="530.0" x2="1008.7" y2="530.0" stroke="#1F5F8B" stroke-width="2.50"/>
+<circle cx="1059.5" cy="530.0" r="3.5" fill="#ffffff" stroke="#1F5F8B" stroke-width="1.50"/>
+<text x="1001.1" y="530.0" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-B</text>
+<text x="1034.1" y="521.0" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#1F5F8B">5</text>
+<line x1="1059.5" y1="555.5" x2="1008.7" y2="555.5" stroke="#1F5F8B" stroke-width="2.50"/>
+<circle cx="1059.5" cy="555.5" r="3.5" fill="#ffffff" stroke="#1F5F8B" stroke-width="1.50"/>
+<text x="1001.1" y="555.5" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-C</text>
+<text x="1034.1" y="546.4" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#1F5F8B">D</text>
+<line x1="1059.5" y1="580.9" x2="1008.7" y2="580.9" stroke="#1F5F8B" stroke-width="2.50"/>
+<circle cx="1059.5" cy="580.9" r="3.5" fill="#ffffff" stroke="#1F5F8B" stroke-width="1.50"/>
+<text x="1001.1" y="580.9" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C">TWO-DIRECT-COUPLED-ACTIVELY-BALANCED-OUTPUTS-D</text>
+<text x="1034.1" y="571.9" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#1F5F8B">E</text>
+<line x1="500.7" y1="123.7" x2="500.7" y2="174.4" stroke="#A52A22" stroke-width="2.50"/>
+<circle cx="500.7" cy="123.7" r="3.5" fill="#ffffff" stroke="#A52A22" stroke-width="1.50"/>
+<text x="500.7" y="182.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C" transform="rotate(-90 500.7 182.1)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
+<text x="491.7" y="149.1" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#A52A22" transform="rotate(-90 491.7 149.1)">13</text>
+<line x1="551.5" y1="123.7" x2="551.5" y2="174.4" stroke="#A52A22" stroke-width="2.50"/>
+<circle cx="551.5" cy="123.7" r="3.5" fill="#ffffff" stroke="#A52A22" stroke-width="1.50"/>
+<text x="551.5" y="182.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C" transform="rotate(-90 551.5 182.1)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
+<text x="542.5" y="149.1" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#A52A22" transform="rotate(-90 542.5 149.1)">15</text>
+<line x1="551.5" y1="123.7" x2="551.5" y2="174.4" stroke="#A52A22" stroke-width="2.50"/>
+<circle cx="551.5" cy="123.7" r="3.5" fill="#ffffff" stroke="#A52A22" stroke-width="1.50"/>
+<text x="551.5" y="182.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C" transform="rotate(-90 551.5 182.1)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
+<text x="542.5" y="149.1" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#A52A22" transform="rotate(-90 542.5 149.1)">P</text>
+<line x1="602.3" y1="123.7" x2="602.3" y2="174.4" stroke="#A52A22" stroke-width="2.50"/>
+<circle cx="602.3" cy="123.7" r="3.5" fill="#ffffff" stroke="#A52A22" stroke-width="1.50"/>
+<text x="602.3" y="182.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F1E1C" transform="rotate(-90 602.3 182.1)">±22-VOLT-DC-SUPPLY-VOLTAGE</text>
+<text x="593.3" y="149.1" font-size="13.0" dominant-baseline="middle" text-anchor="middle" fill="#A52A22" transform="rotate(-90 593.3 149.1)">S</text>
+<text x="551.5" y="56.2" font-size="26.0" dominant-baseline="middle" text-anchor="middle" fill="#1F5F8B" font-weight="700">M8208</text>
+<text x="551.5" y="707.8" font-size="16.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63">Amplifiers · RTO-144 · Ward-Beck Systems</text>
 </svg>
