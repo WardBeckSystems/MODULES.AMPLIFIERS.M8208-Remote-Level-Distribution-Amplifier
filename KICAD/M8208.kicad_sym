@@ -9,7 +9,7 @@
     (property "Manufacturer" "Ward-Beck Systems Ltd." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Category" "AMPLIFIERS" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Connector" "RTO-144" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from Engineering/IO/M8208.pins.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M8208-Remote-Level-Distribution-Amplifier/PINOUTS/M8208.pins.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "M8208_0_1"
       (rectangle (start -45.72 22.86) (end 45.72 -22.86) (stroke (width 0.254) (type default) (color 31 95 139 1)) (fill (type color) (color 227 238 249 1)))
     )
